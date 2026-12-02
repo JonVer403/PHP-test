@@ -102,7 +102,7 @@
                     echo '<div class="reviewText"><h3 class="' . htmlspecialchars($TextColour, ENT_QUOTES, 'UTF-8') . '">8/10</h3><p class="' . htmlspecialchars($TextColour, ENT_QUOTES, 'UTF-8') . '">The weirdest Soundgarden album that doesn\'t try to be like their previous work. Lots of weird time signatures.</p></div>';
                 } elseif($_GET['album'] === 'Far Beyond Driven') { 
                     echo '<img src="Fotos/far-beyond-driven.jpg" alt="Far Beyond Driven" class="albumCover" width="300">';
-                    echo '<div class="reviewText"><h3 class="' . htmlspecialchars($TextColour, ENT_QUOTES, 'UTF-8') . '">8/10</h3><p class="' . htmlspecialchars($TextColour, ENT_QUOTES, 'UTF-8') . '">Heavy shit that makes me happy, love the choice to to end it with a cover of "Planet Caravan".</p></div>';
+                    echo '<div class="reviewText"><h3 class="' . htmlspecialchars($TextColour, ENT_QUOTES, 'UTF-8') . '">8/10</h3><p class="' . htmlspecialchars($TextColour, ENT_QUOTES, 'UTF-8') . '">Heavy shit that makes me happy, love the choice to end it with a cover of "Planet Caravan".</p></div>';
                 } else {
                     echo "<p>No review</p>";
                 }

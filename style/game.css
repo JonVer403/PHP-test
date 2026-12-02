@@ -4,3 +4,13 @@
     padding: 10px;
     background-color: #ffd000;
 }
+
+.cheeseButton {
+    width: 200px;
+}
+
+.cheeseClick {
+    background: none;
+    border: none;
+    cursor: pointer;
+}

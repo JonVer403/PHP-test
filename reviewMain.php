@@ -13,7 +13,7 @@
     <title>Document</title>
     <link rel="stylesheet" href="style/reviewPage.css">
 </head>
-<body>
+<body class="mainReviewBody">
     <header class="mainReviewNav">
         <nav>
             <a href="index.php"><button>Home</button></a>
@@ -37,7 +37,7 @@
                 <a href="ReviewPage.php?album=A Farewell to Kings">
                     <button class="albumButton">
                         <img src="Fotos/farewell-to-kings-cover-600x600.jpg" alt="A Farewell to Kings" class="albumPic">
-                        <h4>A Farewell to Kings - 1997</h4>
+                        <h4>A Farewell to Kings - 1977</h4>
                         <p>Rush</p>
                     </button>
                 </a>

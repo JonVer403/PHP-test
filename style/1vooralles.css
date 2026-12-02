@@ -1,5 +1,7 @@
 body {
     text-align: center;
+    color: white;
+    background-color: #000000;
 }
 
 .logInOutForm {
